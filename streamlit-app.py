@@ -3,7 +3,7 @@ import unicodedata
 
 st.set_page_config(
     page_title="Traditional Mongolian Text Analyzer",page_icon="ᠮ",layout="wide")
-st.markdown("""<style>textarea {font-family: "Noto Sans Mongolian", "Mongolian Baiti", sans-serif !important;font-size: 24px !important;line-height: 1.8 !important;}</style>""", unsafe_allow_html=True)
+st.markdown("""<style>textarea {font-family: "Noto Sans Mongolian", "Mongolian Baiti", sans-serif !important;font-size: 24px !important;line-height: 1.8 !important;
 writing-mode:vertical-lr !important;
 text-orientation:mixed!important;}
 </style>""",unsafe_allow_html=True)
